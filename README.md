@@ -34,6 +34,7 @@
 | **[Remote](https://remote.com/)** | International payroll, EOR, and contractor management platform focused on compliant global employment and payments. | Contractors: $29/mo, EOR: $599/mo | Remote HR free | $3B Valuation |
 | **[Justworks](https://justworks.com/)** | PEO-style platform that combines payroll, benefits, and HR compliance support, particularly popular with startups and growing teams. | Starts at $59/user/mo | N/A | $2B Valuation |
 | **[OnPay](https://onpay.com/)** | Straightforward, affordable full-service payroll solution for small businesses with transparent pricing and solid core features. | $40/mo + $6/user/mo | N/A | ~$100M+ (Private) |
+| **[CertWeekly](https://certweekly.com/)** | Weekly certified payroll reports for US prevailing-wage (Davis-Bacon) public works subcontractors: timesheet CSV in, federal WH-347 PDF and California eCPR file out, with underpayment warnings. | Starts at $39/mo | First report free | Bootstrapped |
 
 ## 💻 Open-Source GitHub Projects
 
